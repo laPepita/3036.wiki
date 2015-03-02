@@ -1,5 +1,6 @@
 Welcome to the CompSciProjSemOne wiki! These are the notes of the semester
-**Let's Start with week 1**
+
+# Let's Start with week 1
 
 Input Pattern (infinite dimensional) ----> Representation (N:finite but large) ----> Feature selection (N:finite but small) ----> Classification ----> Class of its input pattern
 
