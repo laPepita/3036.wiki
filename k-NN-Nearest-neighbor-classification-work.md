@@ -2,6 +2,7 @@
 ------------------------
 https://www.youtube.com/watch?v=k_7gMp5wh5A
 ------------------------
+https://www.youtube.com/user/victorlavrenko
 
 Complexity is one of the weaker points of this algorithm
 Another issue is if you have incorrect data or outliers that can incorrectly label a large "shape area" to a class. To avoid this we can match it to a few nearest neighbors.
