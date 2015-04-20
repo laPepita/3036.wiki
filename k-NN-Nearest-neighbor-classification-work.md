@@ -12,7 +12,7 @@ Use intuition to classify a new point (**X**).
  * find the most similar training example (**X'**)
  * predict its class **y'**
   
-So the algorithm goes:
+### So the algorithm goes:
 Given:
 * training exmaples{xi,yi}
   * xi... attribute-value representaion of examples
